@@ -3,6 +3,8 @@
 Writes exactly one fixed line to /output/entry.txt.
 Deterministic: no randomness, no clock, no network, no input.
 The line is a constant in this file; the program only copies it out.
+Verified: two local runs write byte-identical entry.txt, sha256
+8839596d850b0511c5f797249add016a98efa9ae29b05602ce5058349ea27fda (71 bytes).
 """
 
 import os
